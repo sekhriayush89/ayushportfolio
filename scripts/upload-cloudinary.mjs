@@ -1,4 +1,5 @@
-// Uploads the three optimized hero/about/banner videos to Cloudinary.
+// Uploads the optimized hero intro video to Cloudinary (portrait, banner and the
+// showreel are already hosted there).
 //   1. cp .env.example .env   and put your API key + secret in it
 //   2. npm install
 //   3. npm run upload:videos
@@ -18,7 +19,7 @@ cloudinary.config({ secure: true })
 const cloud = cloudinary.config().cloud_name
 console.log(`Uploading to Cloudinary cloud "${cloud}"...`)
 
-const videos = ['intro', 'portrait', 'banner']
+const videos = ['intro']
 let failed = false
 
 for (const name of videos) {

@@ -48,31 +48,35 @@ export const site = {
 }
 
 // Cloudinary delivery helpers -------------------------------------------------
-// Local videos live in Cloudinary under the "ayush-portfolio" folder
-// (run `npm run upload:videos`). The same files are shipped in /public/videos as
-// an automatic fallback, so the site never breaks if an upload is missing.
-export const cloudVideo = (publicId, width) =>
-  `${CLOUD_BASE}/q_auto,ac_none,w_${width}/${publicId}.mp4`
+// The portrait + banner (chroma-key videos) are streamed straight from
+// Cloudinary, resized and compressed on the fly (q_auto, no audio, fixed width)
+// so they load fast. If the optimized version is not ready yet, the player
+// falls back to the original Cloudinary file. No local video copies needed.
+// The hero intro is tiny (~190 KB) and still ships from /public/videos.
+export const cloudVideo = (versionAndId, width) =>
+  `${CLOUD_BASE}/q_auto,ac_none,w_${width}/${versionAndId}.mp4`
+
+export const cloudOriginal = (versionAndId) => `${CLOUD_BASE}/${versionAndId}.mp4`
 
 export const cloudPoster = (versionAndId, width = 720) =>
   `${CLOUD_BASE}/so_0,f_jpg,q_auto,w_${width}/${versionAndId}.jpg`
 
+const keyed = (versionAndId, width) => ({
+  cloud: cloudVideo(versionAndId, width),
+  fallback: cloudOriginal(versionAndId),
+})
+
 export const localVideos = {
   intro: {
-    cloud: cloudVideo('ayush-portfolio/intro', 640),
+    cloud: '/videos/intro.mp4',
     fallback: '/videos/intro.mp4',
   },
-  portrait: {
-    cloud: cloudVideo('ayush-portfolio/portrait', 720),
-    fallback: '/videos/portrait.mp4',
-  },
-  banner: {
-    cloud: cloudVideo('ayush-portfolio/banner', 1280),
-    fallback: '/videos/banner.mp4',
-  },
+  // "grpahic" is the (misspelled) public id of the portrait video on Cloudinary.
+  portrait: keyed('v1794907358/grpahic', 720),
+  banner: keyed('v1794907358/banner', 1280),
 }
 
-// The eight project videos that were already uploaded to Cloudinary.
+// The project videos (showreel), all hosted on Cloudinary.
 export const projects = [
   { n: '01', id: 'v1794141134/souled_store', title: 'Souled Store', single: false, desc: 'Promotional video for Souled Store, created by Ayush Sekhri.' },
   { n: '02', id: 'v1794141117/born_16_kajal', title: 'Born16 Kajal', single: false, desc: 'Product video for Born16 Kajal, created by Ayush Sekhri.' },
@@ -82,6 +86,7 @@ export const projects = [
   { n: '06', id: 'v1794141140/jewellery2', title: 'Jewellery UGC', single: true, desc: 'Jewellery UGC-style video created by Ayush Sekhri.' },
   { n: '07', id: 'v1794141151/dotkeypromo', title: 'Dot & Key UGC', single: true, desc: 'Dot & Key UGC-style promotional video created by Ayush Sekhri.' },
   { n: '08', id: 'v1794141137/dot_and_key', title: 'Dot & Key Ad', single: false, desc: 'Dot & Key advertisement video created by Ayush Sekhri.' },
+  { n: '09', id: 'v1794907339/animesh', title: 'Born16 Female UGC', single: false, desc: 'Born16 female UGC-style video created by Ayush Sekhri.' },
 ].map((p) => ({
   ...p,
   src: `${CLOUD_BASE}/q_auto,w_720/${p.id}.mp4`,

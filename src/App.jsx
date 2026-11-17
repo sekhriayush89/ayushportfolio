@@ -205,7 +205,7 @@ function KeyedVideo({
         loop
         muted
         playsInline
-        preload={eager ? 'auto' : 'none'}
+        preload={eager ? 'auto' : 'metadata'}
         crossOrigin="anonymous"
         src={src}
         onError={(event) => switchToFallback(event.currentTarget.getAttribute('src'))}
@@ -259,6 +259,7 @@ function AnimatedName({ isVisible }) {
 function ProjectVideo({ project }) {
   const videoRef = useRef(null)
   const [isPlaying, setIsPlaying] = useState(false)
+  const [videoSrc, setVideoSrc] = useState(project.src)
 
   const togglePlayback = () => {
     const video = videoRef.current
@@ -276,7 +277,8 @@ function ProjectVideo({ project }) {
         loop
         muted
         playsInline
-        src={project.src}
+        src={videoSrc}
+        onError={() => setVideoSrc((current) => (current === project.original ? current : project.original))}
         onClick={togglePlayback}
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
