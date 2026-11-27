@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ayushsekhri.in/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://ayushsekhri.in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ayushsekhri.in/"/>
+    <image:image>
+      <image:loc>https://ayushsekhri.in/og-image.jpg</image:loc>
+      <image:title>Ayush Sekhri – AI Content Creator</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141134/souled_store.jpg</video:thumbnail_loc>
+      <video:title>Souled Store – AI video by Ayush Sekhri</video:title>
+      <video:description>Promotional video for Souled Store, created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141134/souled_store.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141117/born_16_kajal.jpg</video:thumbnail_loc>
+      <video:title>Born16 Kajal – AI video by Ayush Sekhri</video:title>
+      <video:description>Product video for Born16 Kajal, created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141117/born_16_kajal.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141121/serum.jpg</video:thumbnail_loc>
+      <video:title>Serum Ad – AI video by Ayush Sekhri</video:title>
+      <video:description>Serum advertisement video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141121/serum.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141149/born16.jpg</video:thumbnail_loc>
+      <video:title>Born16 Ad – AI video by Ayush Sekhri</video:title>
+      <video:description>Born16 advertisement video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141149/born16.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141126/jewellery.jpg</video:thumbnail_loc>
+      <video:title>Jewellery Ad – AI video by Ayush Sekhri</video:title>
+      <video:description>Jewellery advertisement video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141126/jewellery.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141140/jewellery2.jpg</video:thumbnail_loc>
+      <video:title>Jewellery UGC – AI video by Ayush Sekhri</video:title>
+      <video:description>Jewellery UGC-style video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141140/jewellery2.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141151/dotkeypromo.jpg</video:thumbnail_loc>
+      <video:title>Dot &amp; Key UGC – AI video by Ayush Sekhri</video:title>
+      <video:description>Dot &amp; Key UGC-style promotional video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141151/dotkeypromo.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794141137/dot_and_key.jpg</video:thumbnail_loc>
+      <video:title>Dot &amp; Key Ad – AI video by Ayush Sekhri</video:title>
+      <video:description>Dot &amp; Key advertisement video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794141137/dot_and_key.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/so_0,f_jpg,q_auto,w_1280/v1794907339/animesh.jpg</video:thumbnail_loc>
+      <video:title>Born16 Female UGC – AI video by Ayush Sekhri</video:title>
+      <video:description>Born16 female UGC-style video created by Ayush Sekhri.</video:description>
+      <video:content_loc>https://res.cloudinary.com/dw8y3wzsg/video/upload/v1794907339/animesh.mp4</video:content_loc>
+      <video:publication_date>2026-11-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://ayushsekhri.in/">Ayush Sekhri</video:uploader>
+    </video:video>
+  </url>
+</urlset>

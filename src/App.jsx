@@ -350,15 +350,15 @@ export default function App() {
         <section id="top" className="hero-section" aria-labelledby="page-title">
           <div className="hero-copy animate-[rise-in_.9s_cubic-bezier(.2,.8,.2,1)_both]">
             <h1 id="page-title" className="sr-only">
-              Ayush Sekhri – AI Content Creator and Generative AI Video Portfolio, Mohali, India
+              Ayush Sekhri – AI Content Creator and Generative AI Video Creator in Mohali, Punjab, India
             </h1>
             <p className="eyebrow" aria-hidden="true">Welcome to my</p>
             <div className="title-line" aria-hidden="true">
-              <span className="hero-word hero-word-start">Portf</span>
+              <span className="hero-word hero-word-start">Sh</span>
               <div className="video-wrap animate-[video-in_1.1s_.25s_cubic-bezier(.2,.8,.2,1)_both]">
                 <KeyedVideo source={localVideos.intro} label="Ayush Sekhri intro animation" width={640} height={640} decorative eager />
               </div>
-              <span className="hero-word hero-word-end">lio</span>
+              <span className="hero-word hero-word-end">wreel</span>
             </div>
             <div className="year">2026</div>
           </div>
@@ -489,7 +489,7 @@ export default function App() {
             srcSet="/images/banner-800.webp 800w, /images/banner-1632.webp 1632w"
             sizes="100vw"
             width="1632" height="963"
-            alt="My AI Content Creation – Ayush Sekhri portfolio 2026 banner, Mohali"
+            alt="My AI Content Creation – Ayush Sekhri 2026 banner, AI content creator in Mohali"
             loading="lazy" decoding="async"
           />
         </section>

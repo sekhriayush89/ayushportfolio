@@ -8,15 +8,19 @@ export const site = {
   // Overridden at build time with the SITE_URL environment variable.
   url: 'https://ayushsekhri.in',
   name: 'Ayush Sekhri',
-  title: 'Ayush Sekhri | AI Content Creator & Generative AI Video Portfolio',
+  title: 'Ayush Sekhri | AI Content Creator & Generative AI Video Creator in Mohali, India',
   description:
-    'Ayush Sekhri is an AI Content Creator in Mohali, Punjab, India. Portfolio of AI video ads, UGC videos, social media creatives and generative AI visual storytelling for beauty, jewellery and lifestyle brands.',
+    'Ayush Sekhri is an AI Content Creator in Mohali, Punjab, India. AI video ads, UGC videos, social media creatives and generative AI visual storytelling for beauty, jewellery and lifestyle brands.',
   jobTitle: 'AI Content Creator',
   email: 'sekhriayush89@gmail.com',
   bookingUrl: 'https://cal.com/ayush-sekhri/30min',
   locality: 'Mohali',
   region: 'Punjab',
   country: 'IN',
+  latitude: 30.7046,
+  longitude: 76.7179,
+  // Places he serves (for local / geo search and AI answers).
+  areaServed: ['Mohali', 'Chandigarh', 'Panchkula', 'Punjab', 'India', 'Worldwide (remote)'],
   // Add your real profile links (LinkedIn, Instagram, Behance, GitHub...).
   // They are added to the Person schema as `sameAs`, which is the single most
   // useful signal for search engines and AI assistants to recognise you as an entity.
@@ -25,7 +29,11 @@ export const site = {
     'Ayush Sekhri',
     'AI content creator',
     'AI video creator',
-    'generative AI portfolio',
+    'generative AI video creator',
+    'AI content creator Chandigarh',
+    'AI content creator Punjab',
+    'hire AI content creator India',
+    'AI video ads India',
     'UGC video creator',
     'AI ad creative',
     'AI content creator Mohali',
@@ -104,6 +112,10 @@ export const faqs = [
     a: 'Ayush Sekhri is a Creative AI Content Creator based in Mohali, Punjab, India. He works with generative AI tools to produce visual content, video ads, UGC videos, social media creatives, promotional concepts and copywriting.',
   },
   {
+    q: 'Where is Ayush Sekhri based, and does he work with clients remotely?',
+    a: 'Ayush Sekhri is based in Mohali, Punjab, India (near Chandigarh). He works with brands in Mohali, Chandigarh, across India and worldwide, remotely.',
+  },
+  {
     q: 'What services does Ayush Sekhri offer?',
     a: 'AI video ads and visuals, UGC-style videos, social media creatives, promotional concepts, copywriting, AI voiceovers and music, content creation, brand and graphic design, web development and creative AI solutions.',
   },
@@ -117,7 +129,7 @@ export const faqs = [
   },
   {
     q: 'Which brands has Ayush Sekhri created content for?',
-    a: 'The portfolio includes video work for Souled Store, Born16, Dot & Key, and jewellery and serum campaigns.',
+    a: 'His work includes video content for Souled Store, Born16, Dot & Key, and jewellery and serum campaigns.',
   },
   {
     q: 'How can I hire or contact Ayush Sekhri?',
@@ -143,6 +155,11 @@ export function buildJsonLd(base = site.url) {
     jobTitle: site.jobTitle,
     description: site.description,
     email: `mailto:${site.email}`,
+    homeLocation: {
+      '@type': 'Place',
+      name: `${site.locality}, ${site.region}, India`,
+      geo: { '@type': 'GeoCoordinates', latitude: site.latitude, longitude: site.longitude },
+    },
     address: {
       '@type': 'PostalAddress',
       addressLocality: site.locality,
@@ -163,7 +180,7 @@ export function buildJsonLd(base = site.url) {
     '@type': 'WebSite',
     '@id': siteId,
     url: `${base}/`,
-    name: `${site.name} Portfolio`,
+    name: site.name,
     inLanguage: 'en',
     publisher: { '@id': personId },
   }
@@ -196,7 +213,15 @@ export function buildJsonLd(base = site.url) {
     image: ogImage,
     email: site.email,
     provider: { '@id': personId },
-    areaServed: 'Worldwide',
+    areaServed: [
+      { '@type': 'City', name: 'Mohali' },
+      { '@type': 'City', name: 'Chandigarh' },
+      { '@type': 'State', name: 'Punjab' },
+      { '@type': 'Country', name: 'India' },
+      'Worldwide',
+    ],
+    geo: { '@type': 'GeoCoordinates', latitude: site.latitude, longitude: site.longitude },
+    availableLanguage: ['English', 'Hindi', 'Punjabi'],
     address: person.address,
     serviceType: [
       'AI video ads',

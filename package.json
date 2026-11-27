@@ -11,6 +11,7 @@
     "build": "node node_modules/vite/bin/vite.js build && node scripts/postbuild.mjs",
     "preview": "node node_modules/vite/bin/vite.js preview",
     "upload:videos": "node --env-file=.env scripts/upload-cloudinary.mjs",
+    "seo": "node scripts/generate-seo.mjs",
     "optimize:videos": "bash scripts/optimize-videos.sh"
   },
   "dependencies": {
