@@ -354,11 +354,11 @@ export default function App() {
             </h1>
             <p className="eyebrow" aria-hidden="true">Welcome to my</p>
             <div className="title-line" aria-hidden="true">
-              <span className="hero-word hero-word-start">Sh</span>
+              <span className="hero-word hero-word-start">Portf</span>
               <div className="video-wrap animate-[video-in_1.1s_.25s_cubic-bezier(.2,.8,.2,1)_both]">
                 <KeyedVideo source={localVideos.intro} label="Ayush Sekhri intro animation" width={640} height={640} decorative eager />
               </div>
-              <span className="hero-word hero-word-end">wreel</span>
+              <span className="hero-word hero-word-end">lio</span>
             </div>
             <div className="year">2026</div>
           </div>
